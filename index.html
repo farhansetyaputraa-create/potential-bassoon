@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<!--
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  Template Website Valentine - Dibuat oleh dokodingin                        ║
+║  Website: https://dokodingin.com                                             ║
+║  © 2026 dokodingin. All Rights Reserved.                                     ║
+║                                                                              ║
+║  ⚠️  PERINGATAN HAK CIPTA:                                                   ║
+║  Template ini adalah milik dokodingin (dokodingin.com)                       ║
+║  Kamu boleh pakai template ini untuk keperluan pribadi.                      ║
+║                                                                              ║
+║  DILARANG KERAS:                                                             ║
+║  ❌ Mempublikasikan ulang template ini dengan mengubah/menghapus credit      ║
+║  ❌ Menjual template ini kepada orang lain                                   ║
+║  ❌ Mengklaim template ini sebagai karya sendiri                             ║
+║  ❌ Mendistribusikan ulang tanpa izin dari dokodingin                        ║
+║                                                                              ║
+║  Jika ingin menggunakan untuk komersial, hubungi: dokodingin.com             ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+-->
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- GANTI JUDUL WEBSITE DI SINI -->
+<!-- Ini judul yang muncul di tab browser. Ganti nama "Dozy & Dokodingin" jadi nama kalian -->
+<title>Farhan &amp; Debby - Our Love Story 💖</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Dancing+Script:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<meta content="#f15bb5" name="theme-color"/>
+<!-- GANTI DESKRIPSI WEBSITE (untuk SEO) -->
+<meta content="Celebrating the love story of Farhan &amp; Debby - Our journey, memories, and future together" name="description"/>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="navbar" id="navbar">
+<div class="container nav-container">
+<div class="nav-logo">
+<!-- GANTI GAMBAR LOGO NAVBAR DI SINI -->
+<!-- Taruh file gambar kamu di folder 'images' terus ganti 'cute_val_animal.png' jadi nama file kamu -->
+<!-- Contoh: <img src="images/logo_saya.png" alt="Logo Saya" class="nav-logo-img"> -->
+<img alt="Cute Valentine Animal" class="nav-logo-img" src="images/Debby 1.png"/>
+</div>
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" href="#home">Home</a></li>
+<li><a class="nav-link" href="#timeline">Our Story</a></li>
+<li><a class="nav-link" href="#gallery">Gallery</a></li>
+<li><a class="nav-link" href="#wishlist">Wishlist</a></li>
+<li><a class="nav-link" href="#letters">Letters</a></li>
+<li><a class="nav-link" href="#quiz">Quiz</a></li>
+<li><a class="nav-link" href="#game">Game</a></li>
+</ul>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+<i class="fas fa-moon"></i>
+</button>
+</div>
+</div>
+</nav>
+<div class="music-player" id="musicPlayer">
+<div class="music-player-toggle" id="musicToggle">
+<i class="fas fa-music"></i>
+</div>
+<div class="music-player-content" id="musicContent">
+<div class="music-header">
+<h4>Our Playlist <i class="fas fa-music"></i></h4>
+<button class="close-music" id="closeMusic">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<div class="now-playing">
+<div class="album-art">
+<i class="fas fa-compact-disc fa-spin"></i>
+</div>
+<div class="song-info">
+<div class="song-title">Perfect - Ed Sheeran</div>
+<div class="song-artist">Our Song <i class="fas fa-heart"></i></div>
+</div>
+</div>
+<div class="music-controls">
+<button class="music-btn" id="prevBtn"><i class="fas fa-backward"></i></button>
+<button class="music-btn play-btn" id="playBtn"><i class="fas fa-play"></i></button>
+<button class="music-btn" id="nextBtn"><i class="fas fa-forward"></i></button>
+</div>
+<div class="playlist">
+</div>
+</div>
+</div>
+<div class="toast" id="toast">
+<i class="fas fa-check-circle"></i>
+<span id="toastMessage"></span>
+</div>
+<!-- ========== POPUP SELAMAT DATANG ========== -->
+<!-- Ini popup yang muncul pertama kali pas website dibuka -->
+<!-- Ganti nama dan kata-kata sambutannya sesuai keinginan kamu -->
+<div class="welcome-modal" id="welcomeModal">
+<div class="welcome-modal-content">
+<div class="welcome-heart-container">
+<i class="fas fa-heart pulse-animation"></i>
+</div>
+<!-- GANTI JUDUL POPUP -->
+<h1 class="welcome-title">Happy 2 Months ❤️</h1>
+<!-- GANTI NAMA KALIAN -->
+<h2 class="welcome-subtitle">Farhan &amp; Debby</h2>
+<!-- GANTI KATA-KATA SAMBUTAN -->
+<p class="welcome-text">Terima kasih sudah menemani 2 bulan yang penuh cerita. Semoga ini jadi awal dari banyak bulan indah berikutnya.</p>
+<button class="btn btn-primary welcome-btn" id="enterWorldBtn">
+<i class="fas fa-heart"></i> Open My Heart
+            </button>
+</div>
+</div>
+<header class="hero" id="home">
+<!-- GANTI STIKER DEKORASI DI HERO SECTION -->
+<!-- Ini stiker yang melayang-layang di background. Bisa ganti pake icon/stiker apapun -->
+<!-- Contoh: <img src="images/stiker1.png" class="sticker sticker-1" alt="Stiker 1"> -->
+<img alt="Heart pixel" class="sticker sticker-1" src="https://cdn-icons-png.flaticon.com/512/742/742751.png"/>
+<img alt="Star" class="sticker sticker-2" src="https://cdn-icons-png.flaticon.com/512/4138/4138124.png"/>
+<img alt="Lightning" class="sticker sticker-3" src="https://cdn-icons-png.flaticon.com/512/1077/1077035.png"/>
+<div class="hero-content container">
+<!-- GANTI NAMA DI BADGE -->
+<span class="badge"><i class="fas fa-heart"></i> Farhan &amp; Debby <i class="fas fa-heart"></i></span>
+<!-- GANTI JUDUL UTAMA WEBSITE -->
+<h1>Celebrating Us. <br/> The Real Deal.</h1>
+<!-- GANTI DESKRIPSI UTAMA (tulis dengan gaya bahasa kamu sendiri) -->
+<p>Gak perlu hal yang ribet buat bikin aku seneng. <br/> Cukup kamu, cerita random kita, 
+                dan hal-hal kecil yang selalu bikin nyaman.
+                website ini cuma tempat kecil buat nyimpen sedikit cerita tentang kita ♡.</p>
+<div class="countdown-container">
+<div class="countdown-label">Together for</div>
+<div class="countdown-stats">
+<div class="countdown-item">
+<span class="countdown-number" id="daysCount">60</span>
+<span class="countdown-text">Days</span>
+</div>
+<div class="countdown-item">
+<span class="countdown-number" id="hoursCount">7</span>
+<span class="countdown-text">Hours</span>
+</div>
+<div class="countdown-item">
+<span class="countdown-number" id="minutesCount">39</span>
+<span class="countdown-text">Minutes</span>
+</div>
+</div>
+</div>
+<!-- ========== STATISTIK HUBUNGAN ========== -->
+<!-- Ganti angka-angka di bawah sesuai kondisi hubungan kalian -->
+<!-- Angka di data-target adalah angka yang akan ditampilkan -->
+<div class="hero-stats">
+<!-- STATISTIK 1: Jumlah Chat/Pesan -->
+<div class="stat-item">
+<div class="stat-number" data-target="500">500+</div>
+<div class="stat-label">Messages <i class="fas fa-comment-dots"></i></div>
+</div>
+<!-- STATISTIK 2: Jumlah Kencan -->
+<div class="stat-item">
+<div class="stat-number" data-target="0">0+</div>
+<div class="stat-label">Dates <i class="fas fa-calendar-check"></i></div>
+</div>
+<!-- STATISTIK 3: Jumlah Kenangan -->
+<div class="stat-item">
+<div class="stat-number" data-target="500">500+</div>
+<div class="stat-label">Memories <i class="fas fa-camera-retro"></i></div>
+</div>
+</div>
+<div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+<a class="btn btn-primary" href="#wishlist">Ide Kado Buat Ayang <i class="fas fa-gift"></i></a>
+<a class="btn btn-secondary" href="#quiz">Tes Chemistry Kita <i class="fas fa-flask"></i></a>
+<button class="btn btn-share" id="shareBtn">
+<i class="fas fa-share-alt"></i> Share Our Story
+                </button>
+</div>
+</div>
+<!-- GANTI GAMBAR KARAKTER JALAN DI HERO SECTION -->
+<!-- Ini gambar yang jalan-jalan di bagian bawah hero. Ganti pake karakter/maskot kamu -->
+<!-- Pastiin gambarnya PNG transparan biar bagus. Taruh di folder 'images' -->
+<!-- Contoh: <img src="images/karakter_kiri.png" class="walking-animal dozy-walk" alt="Karakter Kiri"> -->
+<img alt="Dozy Walking" class="walking-animal dozy-walk" src="images/dozy_walk.png"/>
+<img alt="Dokodingin Walking" class="walking-animal dokodingin-walk" src="images/dokodingin_walk.png"/>
+</header>
+<div class="modal" id="shareModal">
+<div class="modal-content">
+<span class="close-modal">×</span>
+<h3 class="font-heading" style="text-align: center; margin-bottom: 20px;">Share Your Love <i class="fas fa-heart"></i></h3>
+<div class="share-options">
+<button class="share-option-btn" id="shareIgBtn">
+<i class="fab fa-instagram"></i>
+<span>Instagram Story</span>
+</button>
+<button class="share-option-btn" id="shareNativeBtn">
+<i class="fas fa-share-alt"></i>
+<span>More Options</span>
+</button>
+</div>
+<div class="photo-selection-container" id="photoSelectionContainer" style="display: none;">
+<h4 style="text-align: center; margin-bottom: 10px;">Pilih Momen Kita <i class="fas fa-camera"></i>
+</h4>
+<p style="text-align: center; font-size: 0.85rem; color: #666; margin-bottom: 15px;">
+                    Pilih 1-2 foto favorit buat story kita! <i class="fas fa-magic"></i>
+</p>
+<div class="photo-select-grid" id="photoSelectGrid">
+</div>
+</div>
+<div class="story-preview-container" id="igStoryPreview" style="display: none;">
+<p style="text-align: center; margin-bottom: 10px;">Preview your story:</p>
+<div id="canvasContainer" style="margin-bottom: 15px; display: flex; justify-content: center;">
+</div>
+<button class="btn btn-primary" id="downloadStoryBtn" style="width: 100%;">
+<i class="fas fa-download"></i> Download Image
+                </button>
+</div>
+</div>
+</div>
+<section class="section-padding">
+<div class="container">
+<div class="definition-card">
+<div class="def-header">
+<h2>Partner</h2>
+<span class="phonetic">/part·ner/</span>
+</div>
+<p style="font-size: 1.1rem; margin-bottom: 20px;">
+<i>noun.</i> Orang yang tahan dengerin celotehan random kita 24/7.
+                </p>
+<p>
+                    Seseorang yang tahu pesenan kopi kamu tanpa nanya, yang ngerti kode "aku gapapa" (padahal
+                    kenapa-napa),
+                    dan tim support sistem terbaik untuk mimpi-mimpimu.
+                </p>
+<div style="margin-top: 20px; font-style: italic; color: var(--accent-purple);">
+                    "It's not about finding the perfect person, but seeing an imperfect person perfectly." — Sam
+                    Kean
+                    (Probably)
+                </div>
+</div>
+</div>
+</section>
+<section class="section-padding" id="wishlist" style="background-color: white;">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; font-size: 3rem;">Gift Wishlist <i class="fas fa-gift"></i>
+</h2>
+<!-- GANTI DESKRIPSI WISHLIST -->
+<p style="text-align: center; max-width: 600px; margin: 10px auto 30px;">Ide kado yang gak bakal gagal.
+                Dipilih
+                khusus buat bikin Farhan &amp; Debby makin sayang.</p>
+<div class="budget-tracker">
+<div class="budget-info">
+<span>Budget: Rp <span id="totalBudget">0</span></span>
+<button class="btn-reset" id="resetWishlist"><i class="fas fa-trash-alt"></i> Reset All</button>
+</div>
+</div>
+<div class="wishlist-grid">
+<div class="wishlist-card" data-price="500000">
+<div class="wishlist-header">
+<input class="wishlist-checkbox" id="wish1" type="checkbox"/>
+<div class="priority-stars">
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+<!-- GANTI GAMBAR WISHLIST ITEM 1 -->
+<!-- Ganti 'gaming.jpg' jadi foto produk kado yang kamu mau -->
+<!-- Contoh: <img src="images/kado_gaming.jpg" style="width: 100%; height: 200px; object-fit: cover;" alt="Kado Gaming"> -->
+<img alt="Gaming Setup" src="images/lily.jpg" style="width: 100%; height: 200px; object-fit: cover;"/>
+<!-- GANTI ISI KADO 1 -->
+<div class="gift-content">
+<span class="gift-tag">Hobby Support</span>
+<h3>Buket Lily <i class="fas fa-gamepad"></i></h3>
+<p style="margin: 10px 0; color: #666;">Kalau nanti ada kesempatan, aku ingin memberikan buket lily ini langsung ke tanganmu.
+                            Bukan hanya karena bunganya cantik, tapi karena kamu jauh lebih berarti daripada bunga ini.</p>
+<div class="wishlist-price">Rp 128.000</div>
+<a class="btn btn-secondary" href="https://tk.tokopedia.com/ZSXkjeT3c/" style="font-size: 0.8rem; width: 100%;" target="_blank">
+<i class="fas fa-shopping-cart"></i> Beli di Tokped
+                        </a>
+</div>
+</div>
+<div class="wishlist-card" data-price="750000">
+<div class="wishlist-header">
+<input class="wishlist-checkbox" id="wish2" type="checkbox"/>
+<div class="priority-stars">
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+</div>
+</div>
+<!-- GANTI GAMBAR WISHLIST ITEM 2 -->
+<!-- Ganti 'skincare.jpg' jadi foto produk kado yang kamu mau -->
+<!-- Contoh: <img src="images/kado_skincare.jpg" style="width: 100%; height: 200px; object-fit: cover;" alt="Kado Teddy Bear"> -->
+<img alt="Teddy Bear" src="images/teddy.jpg" style="width: 100%; height: 200px; object-fit: cover;"/>
+<!-- GANTI ISI KADO 2 -->
+<div class="gift-content">
+<span class="gift-tag">Stunning Queen</span>
+<h3>Teddy Bear <i class="fas fa-sparkles"></i></h3>
+<p style="margin: 10px 0; color: #666;">Kalau suatu hari nanti aku tidak bisa berada di dekatmu,
+                            semoga teddy bear ini bisa menjadi pelukan kecil dariku untukmu.!</p>
+<div class="wishlist-price">Rp 227.000</div>
+<a class="btn btn-primary" href="https://tk.tokopedia.com/ZSXkjH5mA/" style="font-size: 0.8rem; width: 100%;" target="_blank">
+<i class="fas fa-shopping-bag"></i> Checkout Yuk
+                        </a>
+</div>
+</div>
+<div class="wishlist-card" data-price="600000">
+<div class="wishlist-header">
+<input class="wishlist-checkbox" id="wish3" type="checkbox"/>
+<div class="priority-stars">
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star active"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+<!-- GANTI GAMBAR WISHLIST ITEM 3 -->
+<!-- Ganti 'couple.jpg' jadi foto produk kado yang kamu mau -->
+<!-- Contoh: <img src="images/kado_couple.jpg" style="width: 100%; height: 200px; object-fit: cover;" alt="Kado Couple"> -->
+<img alt="Couple Fashion" src="images/cincin.jpg" style="width: 100%; height: 200px; object-fit: cover;"/>
+<!-- GANTI ISI KADO 3 -->
+<div class="gift-content">
+<span class="gift-tag">Promise Ring</span>
+<h3>Promise Ring <i class="fas fa-tshirt"></i></h3>
+<p style="margin: 10px 0; color: #666;">Aku berharap suatu hari nanti bisa memberikan promise ring ini sebagai tanda bahwa aku serius. (tapi yang keren, bukan alay)
+                            menjalani hubungan ini dan ingin terus menciptakan banyak kenangan bersamamu.</p>
+<div class="wishlist-price">∞ Forever</div>
+<a class="btn btn-secondary" href="https://tokopedia.com" style="font-size: 0.8rem; width: 100%;" target="_blank">
+<i class="fas fa-shopping-cart"></i> Beli Sekarang
+                        </a>
+</div>
+</div>
+</div>
+<div style="text-align: center; margin-top: 40px;">
+<button class="btn btn-primary" id="surpriseBtn" style="font-size: 1.1rem; padding: 15px 40px;">
+<i class="fas fa-dice"></i> Surprise Me!
+                </button>
+</div>
+</div>
+</section>
+<section class="section-padding" id="gallery">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; font-size: 3rem; color: #332b2b; margin-bottom: 20px; text-shadow: 0 4px 8px rgba(0,0,0,0.6);">
+                Pieces of Us <i class="fas fa-camera-retro"></i>
+</h2>
+<p style="text-align: center; color: #141111; margin-bottom: 60px; font-size: 1.1rem; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.6);">
+                Every photo tells a little story about us, even from afar <i class="fas fa-heart text-danger"></i>
+</p>
+<div class="gallery-container">
+<div class="gallery-grid" id="galleryGrid">
+<!-- ========== GALERI FOTO KALIAN ========== -->
+<!-- Ganti semua URL foto di bawah ini pake foto kalian sendiri -->
+<!-- Bisa upload foto ke folder 'images' terus ganti URL-nya -->
+<!-- Contoh: <img src="images/foto_date_pertama.jpg" alt="First Date"> -->
+<!-- Atau tetep pake link dari internet juga bisa -->
+<!-- FOTO 1 - First Date -->
+<div class="gallery-item">
+<img alt="First Date" src="images/debby 12.jpeg"/>
+<div class="gallery-caption">
+<h3>Little Happiness ✨ <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 2 - Coffee Date -->
+<div class="gallery-item">
+<img alt="Coffee Date" src="images/Debby 10.jpeg"/>
+<div class="gallery-caption">
+<h3>Her Beautiful Smile 🌸 <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 3 - Dinner Together -->
+<div class="gallery-item">
+<img alt="Dinner Together" src="images/debby 13.jpeg"/>
+<div class="gallery-caption">
+<h3>Her Precious Moments 📸 <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 4 - Road Trip -->
+<div class="gallery-item">
+<img alt="Road Trip" src="images/farhan 2.jpeg"/>
+<div class="gallery-caption">
+<h3>The One Who Fell First ❤️<i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 5 - Beach Day -->
+<div class="gallery-item">
+<img alt="Beach Day" src="images/debby 14.jpeg"/>
+<div class="gallery-caption">
+<h3>My Favorite Person 🤍 <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 6 - Movie Night -->
+<div class="gallery-item">
+<img alt="Movie Night" src="images/Debby 5.png"/>
+<div class="gallery-caption">
+<h3>My Comfort 🌼 <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 7 - Sunset Together -->
+<div class="gallery-item">
+<img alt="Sunset Together" src="images/Debby 6.jpeg"/>
+<div class="gallery-caption">
+<h3>Bloom Like a Gerbera 🌼 <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 8 - Picnic Day -->
+<div class="gallery-item">
+<img alt="Sunshine" src="images/Debby 7.jpeg"/>
+<div class="gallery-caption">
+<h3>Sunshine <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 9 - City Lights -->
+<div class="gallery-item">
+<img alt="Blooming Soul" src="images/Debby 8.jpeg"/>
+<div class="gallery-caption">
+<h3>Blooming Soul <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 10 - Rainy Day Cuddles -->
+<div class="gallery-item">
+<img alt="My Favorite Miracle" src="images/Debby 9.jpeg"/>
+<div class="gallery-caption">
+<h3>My Favorite Miracle <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 11 - Autumn Vibes -->
+<div class="gallery-item">
+<img alt="Autumn Vibes" src="images/debby11.jpg.jpeg"/>
+<div class="gallery-caption">
+<h3>My Forever Favorite <i class=""></i></h3>
+</div>
+</div>
+<!-- FOTO 12 - Stargazing Night -->
+<div class="gallery-item">
+<img alt="Stargazing Night" src="images/farhan 1.jpeg"/>
+<div class="gallery-caption">
+<h3>Waiting For You 💙 <i class=""></i></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="lightbox" id="lightbox">
+<span class="lightbox-close" id="lightboxClose">×</span>
+<img alt="Full View" class="lightbox-content" id="lightboxImg" src=""/>
+<div class="lightbox-details">
+<h3 id="lightboxTitle">Title</h3>
+<p id="lightboxDate">Date</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section-padding" id="letters" style="background-color: #fff5f7;">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; font-size: 3rem; margin-bottom: 20px;">
+                Our Love Letters <i class="fas fa-envelope-open-text"></i>
+</h2>
+<p style="text-align: center; max-width: 600px; margin: 0 auto 40px; color: #666;">
+                Words from the heart, saved forever
+            </p>
+<div class="letters-container">
+<!-- ========== SURAT CINTA 1: DARI COWO KE CEWE ========== -->
+<!-- Ganti nama pengirim, penerima, tanggal, dan isi suratnya -->
+<div class="letter-envelope" data-from="Dozy" data-to="Dokodingin">
+<div class="envelope-front">
+<div class="envelope-flap"></div>
+<div class="envelope-label">
+<!-- GANTI NAMA PENGIRIM -->
+<div class="letter-from">From: Farhan <i class="fas fa-heart text-primary"></i></div>
+<!-- GANTI NAMA PENERIMA -->
+<div class="letter-to">To: Debby</div>
+<!-- GANTI TANGGAL -->
+<div class="letter-date">15 july 2026</div>
+</div>
+<button class="open-letter-btn">
+<i class="fas fa-envelope-open"></i> Open Letter
+                        </button>
+</div>
+<div class="letter-content">
+<div class="letter-paper">
+<!-- GANTI SAPAAN -->
+<div class="letter-header">Dear Debby,</div>
+<!-- GANTI ISI SURAT (tulis dari hati, jangan lebay) -->
+<div class="letter-body">
+<p>Even if were long distance I will always be loyal to you 24/7, I will always show 
+                                    my love for you even if its through a screen, 
+                                    I will always love you for loving me like no one else did.</p>
+<p>Thank you for being my partner in crime, my best friend, and my favorite person.
+                                    Here's to many more adventures together! <i class="fas fa-rocket"></i></p>
+</div>
+<!-- GANTI TANDA TANGAN -->
+<div class="letter-signature">
+                                With all my love,<br/>
+<span style="font-family: 'Dancing Script', cursive; font-size: 1.5rem;">Farhan</span>
+</div>
+<button class="close-letter-btn">
+<i class="fas fa-times"></i> Close
+                            </button>
+</div>
+</div>
+</div>
+<!-- ========== SURAT CINTA 2: DARI CEWE KE COWO ========== -->
+<!-- Ganti nama pengirim, penerima, tanggal, dan isi suratnya -->
+<div class="letter-envelope" data-from="Dokodingin" data-to="Dozy">
+<div class="envelope-front">
+<div class="envelope-flap"></div>
+<div class="envelope-label">
+<!-- GANTI NAMA PENGIRIM -->
+<div class="letter-from">From: your pretty gf <i class="fas fa-heart text-danger"></i></div>
+<!-- GANTI NAMA PENERIMA -->
+<div class="letter-to">To: f </div>
+<!-- GANTI TANGGAL -->
+<div class="letter-date">15 july 2026</div>
+</div>
+<button class="open-letter-btn">
+<i class="fas fa-envelope-open"></i> Open Letter
+                        </button>
+</div>
+<div class="letter-content">
+<div class="letter-paper">
+<!-- GANTI SAPAAN -->
+<div class="letter-header">Dear f,</div>
+<!-- GANTI ISI SURAT (tulis dari hati, jangan lebay) -->
+<div class="letter-body">
+<p> Every day with u reminds
+                                    me how lucky i am. <i class="fas fa-smile-beam"></i>
+</p>
+<p>Thank you for always being there, for understanding me even when I don't make
+                                    sense, and for loving me just the way I am. You're my favorite everything! <i class="fas fa-star"></i></p>
+</div>
+<!-- GANTI TANDA TANGAN -->
+<div class="letter-signature">
+                                Forever yours,<br/>
+<span style="font-family: 'Dancing Script', cursive; font-size: 1.5rem;">Debby</span>
+</div>
+<button class="close-letter-btn">
+<i class="fas fa-times"></i> Close
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-padding" id="bucketlist" style="background: white;">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; font-size: 3rem; margin-bottom: 20px;">
+                Our Bucket List <i class="fas fa-bullseye" style="color: var(--accent-purple);"></i>
+</h2>
+<p style="text-align: center; max-width: 600px; margin: 0 auto 40px; color: #666;">
+                Dreams we want to achieve together
+            </p>
+<div class="bucketlist-grid">
+<div class="bucket-category">
+<div class="category-header">
+<i class="fas fa-plane"></i>
+<h3>Travel Adventures</h3>
+</div>
+<div class="bucket-items">
+<div class="bucket-item completed">
+<input checked="" type="checkbox"/>
+<span>Visit Bali together</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Road trip to Bandung</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Explore Edinburgh in Spring</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Beach camping under stars</span>
+</div>
+</div>
+<div class="category-progress">
+<div class="progress-bar">
+<div class="progress-fill" style="width: 25%"></div>
+</div>
+<span class="progress-text">1 of 4 completed</span>
+</div>
+</div>
+<div class="bucket-category">
+<div class="category-header">
+<i class="fas fa-utensils"></i>
+<h3>Food Goals</h3>
+</div>
+<div class="bucket-items">
+<div class="bucket-item completed">
+<input checked="" type="checkbox"/>
+<span>Try all ramen shops in Jakarta</span>
+</div>
+<div class="bucket-item completed">
+<input checked="" type="checkbox"/>
+<span>Cook dinner together</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Bake a cake from scratch</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Food tour in Penang</span>
+</div>
+</div>
+<div class="category-progress">
+<div class="progress-bar">
+<div class="progress-fill" style="width: 50%"></div>
+</div>
+<span class="progress-text">2 of 4 completed</span>
+</div>
+</div>
+<div class="bucket-category">
+<div class="category-header">
+<i class="fas fa-heart"></i>
+<h3>Life Milestones</h3>
+</div>
+<div class="bucket-items">
+<div class="bucket-item completed">
+<input checked="" type="checkbox"/>
+<span>Celebrate 1 year anniversary</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Move in together</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Adopt a pet</span>
+</div>
+<div class="bucket-item">
+<input type="checkbox"/>
+<span>Build our dream home</span>
+</div>
+</div>
+<div class="category-progress">
+<div class="progress-bar">
+<div class="progress-fill" style="width: 25%"></div>
+</div>
+<span class="progress-text">1 of 4 completed</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-padding">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; font-size: 3rem; margin-bottom: 40px;">Our Love
+                Timeline
+                <i class="fas fa-calendar-alt"></i>
+</h2>
+<!-- ========== TIMELINE CERITA KALIAN ========== -->
+<!-- Ada 3 cerita di sini. Ganti semua jadi cerita kalian! -->
+<div class="stories-container">
+<!-- CERITA 1: Pertama Kali Ketemu -->
+<div class="story-card">
+<!-- GANTI JUDUL CERITA -->
+<h3 style="color: var(--accent-pink);">The First Hello <i class="fas fa-hand-paper"></i></h3>
+<!-- GANTI ISI CERITA -->
+<p style="margin-top: 10px; font-size: 0.95rem;">Waktu itu ketemu di Roblox.
+                        Aku lagi jalan jalan, Kamu lagi diem di pinggir danau. aku sapa kamu, kita langsung ngobrol gitu aja.
+                    dan kamu di kejar kejar pocong haha</p>
+<!-- GANTI TANGGAL -->
+<div style="margin-top: 15px; font-size: 0.8rem; color: #888;">30 April 2026</div>
+</div>
+<!-- CERITA 2: Chat Lucu Kalian -->
+<div class="story-card highlight">
+<!-- GANTI JUDUL -->
+<h3 style="color: var(--dark-text);">Chat History Gemes</h3>
+<!-- GANTI ISI CHAT (tulis chat lucu kalian yang memorable) -->
+<div style="margin-top: 15px;">
+<div class="dm-bubble">Debby: "its raining today, and honestly? youve totally won me over"</div>
+<div class="dm-bubble sent">then I guess this rain is gonna be unforgettable for me because its the day you finally became mine."</div>
+</div>
+</div>
+<!-- CERITA 3: Jadian -->
+<div class="story-card">
+<!-- GANTI JUDUL CERITA -->
+<h3 style="color: var(--accent-purple);">Official Jadian <i class="fas fa-lock"></i></h3>
+<!-- GANTI ISI CERITA -->
+<p style="margin-top: 10px; font-size: 0.95rem;">Gak pake tembak-tembakan lebay. Cuma perlu nunggu hujan.
+                    </p>
+<!-- GANTI TANGGAL -->
+<div style="margin-top: 15px; font-size: 0.8rem; color: #888;">15 Mei 2026</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-padding" style="background: rgb(255, 240, 245);">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; margin-bottom: 40px;">Upgrade Hubungan Kita <i class="fas fa-chart-line"></i></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+<div class="gift-card" style="display: flex; align-items: center; padding: 20px; gap: 20px;">
+<div style="background: var(--accent-blue); width: 80px; height: 80px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+<i class="fas fa-headphones"></i>
+</div>
+<div>
+<h4 style="margin-bottom: 5px;">Understanding Love Languages</h4>
+<p style="font-size: 0.85rem; color: #666;">Eps 12 • Biar makin ngerti mau doi</p>
+</div>
+</div>
+<div class="gift-card" style="display: flex; align-items: center; padding: 20px; gap: 20px;">
+<div style="background: var(--accent-purple); width: 80px; height: 80px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+<i class="fas fa-heart"></i>
+</div>
+<div>
+<h4 style="margin-bottom: 5px;">Managing Conflict Healthy</h4>
+<p style="font-size: 0.85rem; color: #666;">Eps 08 • Gelut yang sehat &amp; dewasa</p>
+</div>
+</div>
+<div class="gift-card" style="padding: 30px; background: var(--dark-text); color: white; border: none; display: flex; align-items: center; justify-content: center; text-align: center;">
+<div>
+<i class="fas fa-quote-left" style="font-size: 2rem; color: var(--accent-yellow); margin-bottom: 15px;"></i>
+<p style="font-style: italic; font-size: 1.1rem;">"Hubungan Farhan &amp; Debby itu kayak
+                            tanaman,
+                            harus disiram
+                            tiap hari pake perhatian &amp; meme lucu."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-padding" id="quiz">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; margin-bottom: 30px;">Seberapa Synced Kita? <i class="fas fa-puzzle-piece"></i></h2>
+<div class="quiz-container" id="quiz-dynamic">
+<p>Loading Quiz...</p>
+</div>
+</div>
+</section>
+<section class="section-padding" id="game" style="background: var(--card-bg);">
+<div class="container">
+<h2 class="font-heading" style="text-align: center; margin-bottom: 30px;">
+                Catch The Love <i class="fas fa-gamepad"></i>
+</h2>
+<div class="game-container" style="position: relative; max-width: 600px; margin: 0 auto; border: 4px solid var(--dark-text); border-radius: 20px; overflow: hidden; background: #ffe5ec;">
+<canvas height="400" id="gameCanvas" style="display: block; width: 100%;" width="600"></canvas>
+<div id="gameUI" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.8); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 10;">
+<h3 class="font-heading" style="font-size: 2.5rem; color: var(--accent-pink); margin-bottom: 20px;">
+                        Love Catcher</h3>
+<p style="text-align: center; margin-bottom: 30px; max-width: 80%;">
+                        Tangkap <i class="fas fa-heart text-danger"></i> &amp; <i class="fas fa-envelope text-primary"></i>.<br/>
+                        Hindari <i class="fas fa-flag text-danger"></i> (Red Flags)!
+                    </p>
+<button class="btn btn-primary" id="startGameBtn" style="font-size: 1.2rem;">
+<i class="fas fa-play"></i> Start Game
+                    </button>
+</div>
+<div id="gameHUD" style="position: absolute; top: 15px; left: 15px; right: 15px; display: none; justify-content: space-between; font-weight: bold; font-family: var(--font-heading); font-size: 1.2rem; pointer-events: none;">
+<div style="background: white; padding: 5px 15px; border-radius: 20px; border: 2px solid var(--dark-text);">
+                        Score: <span id="gameScore">0</span>
+</div>
+<div style="background: white; padding: 5px 15px; border-radius: 20px; border: 2px solid var(--dark-text);">
+                        Lives: <span id="gameLives">3</span> <i class="fas fa-heart text-danger"></i>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- GANTI BACKGROUND GAMBAR SECTION INI -->
+<!-- Ini background foto alam di section 'Our Core Memories' -->
+<!-- Ganti 'nature_bg.png' pake foto background yang kamu mau -->
+<!-- Contoh: style="background: url('images/background_saya.jpg') no-repeat center center/cover; ..." -->
+<section class="section-padding" style="background: url('images/nature_bg.png') no-repeat center center/cover; background-attachment: fixed; border-top: 3px solid var(--dark-text); border-bottom: 3px solid var(--dark-text);">
+<h2 class="font-heading" style="text-align: center; font-size: 2rem; margin-bottom: 20px; color: rgb(228, 227, 227); text-shadow: 0 4px 8px rgba(0,0,0,0.6);">
+            Pieces of Us
+            <i class="fas fa-camera"></i>
+</h2>
+<div class="marquee">
+<div class="marquee-content">
+<!-- ========== FOTO MARQUEE (FOTO YANG JALAN OTOMATIS) ========== -->
+<!-- Ini foto-foto yang jalan otomatis dari kanan ke kiri -->
+<!-- Ganti semua URL foto di bawah pake foto kalian -->
+<!-- Ada 2 set foto yang sama biar animasinya loop terus -->
+<!-- FOTO MARQUEE 1 -->
+<div class="ugc-item">
+<img alt="Holding Hands" src="images/debby 12.jpeg"/>
+<div class="ugc-caption">Little Happiness ✨ <i class="fas fa-city"></i></div>
+</div>
+<!-- FOTO MARQUEE 2 -->
+<div class="ugc-item">
+<img alt="Laughing" src="images/Debby 10.jpeg"/>
+<div class="ugc-caption">Her Beautiful Smile 🌸 <i class="fas fa-laugh-squint"></i></div>
+</div>
+<!-- FOTO MARQUEE 3 -->
+<div class="ugc-item">
+<img alt="Date Night" src="images/debby 13.jpeg"/>
+<div class="ugc-caption">Her Precious Moments 📸 <i class="fas fa-utensils"></i>
+</div>
+</div>
+<!-- FOTO MARQUEE 4 -->
+<div class="ugc-item">
+<img alt="Travel" src="images/farhan 2.jpeg"/>
+<div class="ugc-caption">The One Who Fell First ❤️ <i class="fas fa-car-side"></i></div>
+</div>
+<!-- FOTO MARQUEE 5 -->
+<div class="ugc-item">
+<img alt="Holding Hands" src="images/debby 14.jpeg"/>
+<div class="ugc-caption">My Favorite Person 🤍 <i class="fas fa-city"></i></div>
+</div>
+</div>
+<!-- SET FOTO MARQUEE KEDUA (DUPLIKAT BIAR ANIMASI LOOP) -->
+<!-- Ganti foto di bawah ini sama kayak set pertama di atas -->
+<div class="marquee-content">
+<div class="ugc-item">
+<img alt="Holding Hands" src="images/debby 12.jpeg"/>
+<div class="ugc-caption">Little Happiness ✨ <i class="fas fa-city"></i></div>
+</div>
+<div class="ugc-item">
+<img alt="Holding Hands" src="images/debby 12.jpeg"/>
+<div class="ugc-caption">Little Happiness ✨ <i class="fas fa-city"></i></div>
+</div>
+<div class="ugc-item">
+<div class="ugc-item">
+<img alt="Date Night" src="images/debby 13.jpeg"/>
+<div class="ugc-caption">Her Precious Moments 📸 <i class="fas fa-utensils"></i>
+</div>
+</div>
+<div class="ugc-item">
+<img alt="Travel" src="images/farhan 2.jpeg"/>
+<div class="ugc-caption">The One Who Fell First ❤️ <i class="fas fa-car-side"></i></div>
+</div>
+<div class="ugc-item">
+<img alt="Holding Hands" src="images/debby 14.jpeg"/>
+<div class="ugc-caption">My Favorite Person 🤍 <i class="fas fa-city"></i></div>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<h2 class="font-heading" style="margin-bottom: 20px;">Forever Partner in Crime.</h2>
+<p>Happy 2nd Monthsary! Made with ❤️ <i class="fas fa-heart"></i> for my favorite person.</p>
+<p style="font-size: 0.8rem; opacity: 0.7; margin-top: 10px;"></p>
+</div>
+<!-- Copyright & Credit Notice -->
+<div class="container" style="margin-top: 40px; padding-top: 30px; border-top: 2px solid rgba(255,255,255,0.2);">
+<p style="font-size: 0.85rem; opacity: 0.8; text-align: center; margin-bottom: 10px;">
+                 <strong></strong> | <a href="https://dokodingin.com" style="color: var(--accent-yellow); text-decoration: none;" target="_blank"></a>
+</p>
+<p style="font-size: 0.75rem; opacity: 0.7; text-align: center; max-width: 600px; margin: 0 auto;">
+
+            </p>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
